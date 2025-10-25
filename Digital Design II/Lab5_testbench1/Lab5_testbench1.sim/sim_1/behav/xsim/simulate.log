@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+Case 1: PASSED. Sum:  0 Carry: 0
+Case 2: FAIL.
+Case 3: PASSED. Sum: 13 Carry: 0
+Case 5: PASSED. Sum: 15 Carry: 0
+Case 6: PASSED. Sum: 12 Carry: 1
+$finish called at time : 50 ns : File "C:/Users/thuon/CMPE125_projects/Lab5_testbench1/Lab5_testbench1.srcs/sim_1/new/seft_test_Testbench.v" Line 50

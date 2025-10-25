@@ -1,0 +1,16 @@
+Time resolution is 1 ps
+Time	 A		 b		 f		 sum		 cout
+--------------------------------------
+0ns	ffff0000	0f0f0f0f	000	0f0f0000
+10ns	ffff0000	0f0f0f0f	001	ffff0f0f
+20ns	00000064	0000001b	010	0000007f
+30ns	7fffffff	00000001	010	80000000
+40ns	00000064	0000001b	110	00000049
+50ns	80000000	00000001	110	7fffffff
+60ns	ffffffff	00000000	011	00000001
+70ns	00000032	00000032	110	00000000
+80ns	00000032	00000014	110	0000001e
+90ns	00000032	00000014	101	fffffffb
+100ns	00000005	0000000a	111	00000001
+110ns	00000014	0000000a	111	00000000
+$finish called at time : 120 ns : File "C:/Users/thuon/CMPE125_projects/lab7_ALU/lab7_ALU.srcs/sim_1/new/testbench.v" Line 68

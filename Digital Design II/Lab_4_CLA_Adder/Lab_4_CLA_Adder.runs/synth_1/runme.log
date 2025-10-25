@@ -1,0 +1,61 @@
+
+*** Running vivado
+    with args -log CLA_Adder.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source CLA_Adder.tcl
+
+
+
+****** Vivado v2024.1 (64-bit)
+  **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Mon Mar  3 20:10:10 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source CLA_Adder.tcl -notrace
+create_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:12 . Memory (MB): peak = 514.039 ; gain = 201.336
+Command: synth_design -top CLA_Adder -part xc7k70tfbv676-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 45708
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 970.949 ; gain = 453.945
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'CLA_Adder' [C:/Users/thuon/CMPE125_projects/Lab_4_CLA_Adder/Lab_4_CLA_Adder.srcs/sources_1/new/CLA_Adder.v:23]
+INFO: [Synth 8-6157] synthesizing module 'GP_Full_Adder' [C:/Users/thuon/CMPE125_projects/Lab_4_CLA_Adder/Lab_4_CLA_Adder.srcs/sources_1/new/CLA_Adder.v:38]
+INFO: [Synth 8-6155] done synthesizing module 'GP_Full_Adder' (0#1) [C:/Users/thuon/CMPE125_projects/Lab_4_CLA_Adder/Lab_4_CLA_Adder.srcs/sources_1/new/CLA_Adder.v:38]
+INFO: [Synth 8-6155] done synthesizing module 'CLA_Adder' (0#1) [C:/Users/thuon/CMPE125_projects/Lab_4_CLA_Adder/Lab_4_CLA_Adder.srcs/sources_1/new/CLA_Adder.v:23]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:11 . Memory (MB): peak = 1079.281 ; gain = 562.277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:11 . Memory (MB): peak = 1079.281 ; gain = 562.277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7k70tfbv676-1
+INFO: [Device 21-403] Loading part xc7k70tfbv676-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:11 . Memory (MB): peak = 1079.281 ; gain = 562.277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:12 . Memory (MB): peak = 1079.281 ; gain = 562.277
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+INFO: [Device 21-9227] Part: xc7k70tfbv676-1 does not have CEAM library.

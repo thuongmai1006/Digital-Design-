@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/thuon/CMPE124_project/Quiz3/Quiz3.srcs/sources_1/new/testquiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testquiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/thuon/CMPE124_project/Quiz3/Quiz3.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

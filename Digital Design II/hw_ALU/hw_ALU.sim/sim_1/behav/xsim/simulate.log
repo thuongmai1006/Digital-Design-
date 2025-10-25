@@ -1,0 +1,16 @@
+Time resolution is 1 ps
+Time	 a		 b		 cin	|	 sum		 cout
+-------------------------------------------------------------
+0ns	0000	0000	0	|	0000	0
+10ns	0001	0004	1	|	0006	0
+20ns	ffff	0001	0	|	0000	1
+30ns	8000	8000	0	|	0000	1
+40ns	1234	5678	0	|	68ac	0
+50ns	aaaa	5555	0	|	ffff	0
+60ns	1234	4321	0	|	5555	0
+70ns	aaaa	5555	0	|	ffff	0
+80ns	0001	0004	0	|	0005	0
+90ns	aaaa	5555	1	|	0000	1
+100ns	1234	4321	1	|	5556	0
+110ns	aaaa	5555	0	|	ffff	0
+$finish called at time : 120 ns : File "C:/Users/thuon/CMPE125_projects/hw_ALU/hw_ALU.srcs/sim_1/new/testbench.v" Line 61

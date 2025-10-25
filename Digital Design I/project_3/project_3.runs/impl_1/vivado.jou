@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Nov 20 09:58:12 2024
+# Process ID: 33464
+# Current directory: C:/Users/thuon/CMPE124_project/project_3/project_3.runs/impl_1
+# Command line: vivado.exe -log Tri_state_buffer.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Tri_state_buffer.tcl -notrace
+# Log file: C:/Users/thuon/CMPE124_project/project_3/project_3.runs/impl_1/Tri_state_buffer.vdi
+# Journal file: C:/Users/thuon/CMPE124_project/project_3/project_3.runs/impl_1\vivado.jou
+# Running On        :thuong_mai
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22621
+# Processor Detail  :12th Gen Intel(R) Core(TM) i7-1250U
+# CPU Frequency     :1882 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16782 MB
+# Swap memory       :6268 MB
+# Total Virtual     :23050 MB
+# Available Virtual :5622 MB
+#-----------------------------------------------------------
+source Tri_state_buffer.tcl -notrace

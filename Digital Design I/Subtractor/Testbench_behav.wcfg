@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="Testbench_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="Testbench" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,000.001 ns"></ZoomEndTime>
+      <Cursor1Time time="1,000.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="250"></NameColumnWidth>
+      <ValueColumnWidth column_width="120"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="15" />
+   <wvobject fp_name="/Testbench/i" type="array">
+      <obj_property name="ElementShortName">i[0:7]</obj_property>
+      <obj_property name="ObjectShortName">i[0:7]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/ar1" type="logic">
+      <obj_property name="ElementShortName">ar1</obj_property>
+      <obj_property name="ObjectShortName">ar1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/ar2" type="logic">
+      <obj_property name="ElementShortName">ar2</obj_property>
+      <obj_property name="ObjectShortName">ar2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/ar3" type="logic">
+      <obj_property name="ElementShortName">ar3</obj_property>
+      <obj_property name="ObjectShortName">ar3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/br2" type="logic">
+      <obj_property name="ElementShortName">br2</obj_property>
+      <obj_property name="ObjectShortName">br2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/br1" type="logic">
+      <obj_property name="ElementShortName">br1</obj_property>
+      <obj_property name="ObjectShortName">br1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/br3" type="logic">
+      <obj_property name="ElementShortName">br3</obj_property>
+      <obj_property name="ObjectShortName">br3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/ar4" type="logic">
+      <obj_property name="ElementShortName">ar4</obj_property>
+      <obj_property name="ObjectShortName">ar4</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/br4" type="logic">
+      <obj_property name="ElementShortName">br4</obj_property>
+      <obj_property name="ObjectShortName">br4</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/SEL" type="logic">
+      <obj_property name="ElementShortName">SEL</obj_property>
+      <obj_property name="ObjectShortName">SEL</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/C" type="logic">
+      <obj_property name="ElementShortName">C</obj_property>
+      <obj_property name="ObjectShortName">C</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/C1" type="logic">
+      <obj_property name="ElementShortName">C1</obj_property>
+      <obj_property name="ObjectShortName">C1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/C2" type="logic">
+      <obj_property name="ElementShortName">C2</obj_property>
+      <obj_property name="ObjectShortName">C2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/C3" type="logic">
+      <obj_property name="ElementShortName">C3</obj_property>
+      <obj_property name="ObjectShortName">C3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Testbench/C4" type="logic">
+      <obj_property name="ElementShortName">C4</obj_property>
+      <obj_property name="ObjectShortName">C4</obj_property>
+   </wvobject>
+</wave_config>

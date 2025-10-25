@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+At time                    0, d=0, c=0, q=x
+At time                 5000, d=0, c=1, q=1
+At time                10000, d=1, c=0, q=1
+At time                15000, d=1, c=1, q=0
+At time                20000, d=0, c=0, q=0
+At time                25000, d=0, c=1, q=1
+At time                30000, d=1, c=0, q=1
+At time                35000, d=1, c=1, q=0
+$finish called at time : 40 ns : File "C:/Users/thuon/CMPE124_project/project_2/project_2.srcs/sim_1/new/TestBench.v" Line 35

@@ -1,0 +1,13 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sim_1/new/tesbench_q2.v,1740266751,verilog,,,,tesbench_q2,,,,,,,,
+C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sim_1/new/testbench.v,1740265501,verilog,,,,testbench,,,,,,,,
+C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sim_1/new/testbench_q3.v,1740279467,verilog,,,,testbench_q3,,,,,,,,
+C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sim_1/new/testbench_q4.v,1740287615,verilog,,,,testbench_q4,,,,,,,,
+C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sources_1/new/decoder_2_4.v,1740370424,verilog,,C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sim_1/new/testbench_q4.v,,decoder_2_4,,,,,,,,
+C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sources_1/new/minority.v,1740266520,verilog,,C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sim_1/new/tesbench_q2.v,,minority,,,,,,,,
+C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sources_1/new/priority.v,1740278435,verilog,,C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sim_1/new/testbench_q3.v,,priority,,,,,,,,
+C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sources_1/new/question1.v,1740264099,verilog,,C:/Users/thuon/CMPE125_projects/hw2_1/hw2_1.srcs/sim_1/new/testbench.v,,question1,,,,,,,,

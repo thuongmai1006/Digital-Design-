@@ -1,0 +1,7 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/Users/thuon/CMPE124_project/lab6_onebit/lab6_onebit.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/Users/thuon/CMPE124_project/lab6_onebit/lab6_onebit.srcs/sim_1/new/Testbench.v,1732140974,verilog,,,,Testbench,,,,,,,,
+C:/Users/thuon/CMPE124_project/lab6_onebit/lab6_onebit.srcs/sources_1/new/D_flipflop_onebit.v,1732184178,verilog,,C:/Users/thuon/CMPE124_project/lab6_onebit/lab6_onebit.srcs/sim_1/new/Testbench.v,,D_flipflop_onebitmodule;mux_2x1;onebit_reg,,,,,,,,

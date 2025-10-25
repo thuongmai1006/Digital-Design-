@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="thuon" Host="THUONG_MAI" Pid="23580" HostCore="12" HostMemory="016782143488">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="thuon" Host="THUONG_MAI" Pid="41136" HostCore="12" HostMemory="016782143488">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="thuon" Host="THUONG_MAI" Pid="8220" HostCore="12" HostMemory="016782143488">
+    </Process>
+</ProcessHandle>
